@@ -1,7 +1,133 @@
 # Git Practice Repository
 
-## About This Repo
-This repository exists for Git practice only. Nothing here is production code.
-Break it, fix it, experiment freely.
+Welcome. This repo exists for one reason: so you can break things safely.
+
+Nothing here is production code. Nothing here matters. Push bad commits, create
+messy branches, delete things by accident — that is the entire point. Every
+mistake you make here is one you will not make on the real project.
+
+---
+
+## How to use this repo
+
+**Drill 1 — Create your own file**
+
+```
+git clone https://github.com/Fedgix/workouts.git
+cd workouts
+git checkout -b feature/your-name
+```
+
+Create a file named after yourself (`yourname.md`), write a few lines in it,
+then:
+
+```
+git add .
+git commit -m "feat: add profile for your name"
+git push origin feature/your-name
+```
+
+Open a Pull Request on GitHub. Nothing will conflict — that is intentional.
+
+**Drill 2 — Edit the shared section below**
+
+Everyone edits the SAME lines in "Favourite Tools" and pushes one at a time.
+Whoever pushes second will hit a merge conflict. That is the exercise.
+
+---
 
 ## Team
+
+Add your name and one line about yourself.
+
+- 
+- 
+- 
+- 
+- 
+
+---
+
+## Favourite Tools
+
+⚠️ DRILL 2 HAPPENS HERE. Everyone edits these exact three lines.
+
+Editor: to be filled
+Terminal: to be filled
+Browser: to be filled
+
+---
+
+## Favourite Programming Language
+
+⚠️ DRILL 4 HAPPENS HERE. Same idea, second round.
+
+Language: to be filled
+Why: to be filled
+
+---
+
+## Conflict Survival Guide
+
+When a conflict happens, Git writes both versions into the file like this:
+
+```
+<<<<<<< HEAD
+Editor: VS Code
+=======
+Editor: Sublime Text
+>>>>>>> main
+```
+
+Read it as: HEAD is your version. Below the `=======` is what is already on main.
+
+To fix it:
+
+1. Open the file
+2. Decide what should stay — one version, the other, or a combination
+3. Delete all three markers: `<<<<<<<`, `=======`, `>>>>>>>`
+4. Save the file
+5. `git add .`
+6. `git commit -m "fix: resolve merge conflict in README"`
+7. `git push`
+
+Do not delete the whole section to make the conflict disappear. That deletes
+someone else's work, and on a real project that is how people lose a day.
+
+---
+
+## Useful commands for today
+
+```
+git status                    # what state am I in
+git log --oneline --graph     # what does history actually look like
+git branch                    # which branches exist
+git reset --soft HEAD~1       # undo last commit, keep the changes
+git reflog                    # find a commit you thought you lost
+```
+
+`git status` is the answer to most confusion. Run it constantly.
+
+---
+
+## Commit message format
+
+```
+feat:     a new feature
+fix:      a bug fix
+refactor: restructuring code without changing behaviour
+docs:     documentation only
+chore:    config, setup, dependencies
+```
+
+Example: `feat: add user profile file`
+
+---
+
+## Notes
+
+Anything you learn today, write it below. This section is yours.
+
+- 
+- 
+-
