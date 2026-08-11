@@ -51,11 +51,19 @@ Add your name and one line about yourself.
 ## Favourite Tools
 
 ⚠️ DRILL 2 HAPPENS HERE. Everyone edits these exact three lines.
+<<<<<<< HEAD
 Editor: VS Code
 Terminal: PowerShell
 Browser: Chrome
 Favourite: GitHub
 ---
+=======
+
+
+Editor: VS Code
+Terminal: PowerShell
+Browser: Chrome
+>>>>>>> dfbc5687d4fa9304df94d48fdf47089403295916
 
 ## Favourite Programming Language
 
