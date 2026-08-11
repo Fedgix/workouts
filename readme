@@ -54,12 +54,18 @@ Add your name and one line about yourself.
 
 
 
+
 Editor: Sublime
 Terminal: PowerShell
 Browser: Chrome
 
 
 
+
+
+Editor: VS Code
+Terminal: CMD
+Browser: Edge
 
 
 ## Favourite Programming Language
@@ -76,11 +82,7 @@ Why: to be filled
 When a conflict happens, Git writes both versions into the file like this:
 
 ```
-<<<<<<< HEAD
-Editor: VS Code
-=======
-Editor: Sublime Text
->>>>>>> main
+
 ```
 
 Read it as: HEAD is your version. Below the `=======` is what is already on main.
