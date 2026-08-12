@@ -12,7 +12,7 @@ mistake you make here is one you will not make on the real project.
 
 **Drill 1 — Create your own file**
 
-```
+```bash
 git clone https://github.com/Fedgix/workouts.git
 cd workouts
 git checkout -b feature/your-name
